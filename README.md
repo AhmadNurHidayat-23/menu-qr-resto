@@ -4,7 +4,7 @@ Pemesanan makanan melalui QR meja. Dibuat dengan identitas restoran **Ruang Rasa
 
 ## Fitur
 
-- Landing page, pencarian, kategori, foto menu, dan keranjang per meja.
+- Landing pages, pencarian, kategori, foto menu, dan keranjang per meja.
 - QR SVG unik untuk setiap meja, dapat diunduh dari area petugas.
 - Checkout tanpa akun; harga dihitung server, stok dikurangi secara atomik, dan pengiriman berulang tidak menggandakan pesanan.
 - Tautan pelacakan pribadi dengan pembaruan otomatis setiap 5 detik.
